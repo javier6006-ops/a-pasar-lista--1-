@@ -1,0 +1,7 @@
+{
+  "name": "A pasar lista",
+  "description": "A modern web application for facial recognition-based attendance tracking, inspired by a Python-based system. It allows enrolling users via webcam or image files and running live attendance sessions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
